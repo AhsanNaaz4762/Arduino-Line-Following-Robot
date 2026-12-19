@@ -94,12 +94,6 @@ A PD-based control approach provides steering correction, while a line-loss reco
 6. Upload the program to the Arduino.
 7. Place the robot on the prepared line-following track and test its operation.
 
-## Project Resources
-
-- **Project Report:** Add your project report file or link here.
-- **Demonstration Video:** Add your video link here.
-- **Project Images:** See the `Images` folder.
-
 ## Learning Outcomes
 
 - Arduino programming and embedded systems.
